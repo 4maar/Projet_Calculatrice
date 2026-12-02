@@ -1,4 +1,4 @@
-# TP_Git
+# Calculatrice
 
 mon premier projet avec Git
 # fonctionnalités
