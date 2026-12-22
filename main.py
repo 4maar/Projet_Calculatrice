@@ -11,3 +11,4 @@ else:
 
 
 
+print("puissance = ", a**b)
